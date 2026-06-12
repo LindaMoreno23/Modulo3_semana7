@@ -1,0 +1,15 @@
+Al realizar una petición POST a la ruta /reportes, el sistema registra un nuevo 
+reporte y le asigna un identificador.
+
+Al consultar la ruta GET /reportes, el sistema devuelve todos los reportes almacenados 
+en formato JSON, incluyendo el id, el tipo y la descripción.
+
+Ejemplo de respuesta:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  }
+]
